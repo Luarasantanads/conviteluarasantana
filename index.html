@@ -690,10 +690,11 @@
         </a>
       </article>
 
-      <!-- Colação de Grau (sem horário conforme solicitado) -->
+      <!-- Colação de Grau -->
       <article class="event-card">
         <h3 class="event-title">Colação de Grau</h3>
         <p class="event-detail"><strong>Data:</strong> 29 de janeiro de 2027</p>
+        <p class="event-detail"><strong>Horário:</strong> 20:00h</p>
         <p class="event-detail"><strong>Local:</strong> Univasf — Juazeiro</p>
         <p class="event-detail"><strong>Endereço:</strong> Av. Antônio Carlos Magalhães, 510, Santo Antônio (Country Club) — Juazeiro - BA</p>
         <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=UNIVASF+Av+Antonio+Carlos+Magalhaes+510+Juazeiro+BA" target="_blank" rel="noopener noreferrer">
@@ -826,14 +827,10 @@
       const status = document.getElementById("guest-status").value;
       const message = document.getElementById("guest-message").value.trim();
 
-      let text = `Olá, Luara! Sou *${name}*.
-`;
+      let text = `Olá, Luara! Sou *${name}*.\n`;
       text += `*Confirmação:* ${status}`;
       if (message) {
-        text += `
-
-*Mensagem especial:*
-${message}`;
+        text += `\n\n*Mensagem especial:*\n${message}`;
       }
 
       const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
